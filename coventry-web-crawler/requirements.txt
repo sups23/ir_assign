@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+pandas
+pytest
+cloudscraper
+mysql-connector-python
+playwright
+playwright-stealth
+nltk
+streamlit

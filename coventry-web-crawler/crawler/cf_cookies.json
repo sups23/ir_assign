@@ -1,0 +1,51 @@
+[
+  {
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Wed+Aug+27+2025+11%3A19%3A29+GMT%2B0545+(Nepal+Time)&version=202411.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=789b1398-77f1-428e-b724-6c0f6269e9e3&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=1%3A1%2C2%3A0%2C3%3A0%2C4%3A0&intType=2&geolocation=NP%3B3&AwaitingReconsent=false",
+    "domain": "pureportal.coventry.ac.uk",
+    "path": "/",
+    "expires": 1787731200,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "OptanonAlertBoxClosed",
+    "value": "2025-08-19T03:41:28.939Z",
+    "domain": "pureportal.coventry.ac.uk",
+    "path": "/",
+    "expires": 1787731200,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cf_clearance",
+    "value": "z9DulG.SMkAGvz.nxR33p52qKdRidIB9U6gph2q7504-1756351532-1.2.1.1-vtTpZsJ5slZNizbG2D7VoKz2CdLcrDZpfYQgHzIUUAyNGxAOtRg3KEii5CF7jjSxlDoyo_5JJByzOI6RvT6VPaqvvMIIVBc9db5WP1rma39JzDKFG4biKF_UTwUH0pBR20YysN2kwd75toIk.s9sWhA7zoFOqn7Z5Y.oEVxr6wffC2jOOUAbHpojVOVX01h9W9UbtwrrOPHkWu2_OkSxpyawEQ3TQrZlqdH0GRNemzE",
+    "domain": "pureportal.coventry.ac.uk",
+    "path": "/",
+    "expires": 1756481600,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "JSESSIONID",
+    "value": "B3FD6B7EC1AA15079118C3700A6441AC.DS9EuTomcatC2",
+    "domain": "pureportal.coventry.ac.uk",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "7W5bkFJPoKRsCM7mThbGdaHdhjOzUz5eB9RJ78o6jjY-1756351527-1.0.1.1-e4.j4uuCSbht.jwR7OUGu6vHTIwBAokTFT.Xs9nzamtr.o5po7jFQml6kgcV6j0JRQIQViKWZeu7w1f0LBlH_XsSm8Vgmhe0fGaDFXfvoSI",
+    "domain": "pureportal.coventry.ac.uk",
+    "path": "/",
+    "expires": 1756272937,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]
