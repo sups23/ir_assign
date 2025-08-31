@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Starting Coventry Publications Classification System..."
+echo "Starting Coventry Publications Search & Classification System..."
 
 # Check if Python is installed
 if ! command -v python3 &> /dev/null; then
@@ -20,7 +20,7 @@ source venv/bin/activate
 
 # Install required packages
 echo "Installing required packages..."
-pip install -r ./classification/requirements.txt
+pip install -r ./coventry-web-crawler/requirements.txt
 
 # Check if streamlit is installed in the virtual environment
 if ! command -v streamlit &> /dev/null; then
@@ -28,6 +28,19 @@ if ! command -v streamlit &> /dev/null; then
     pip install streamlit
 fi
 
-# Run the Classification Streamlit app
-echo "Launching Classification System..."
-python -m streamlit run ./classification/classification_gui.py
+# Provide choice for which GUI to run
+echo "Which GUI would you like to run?"
+echo "1) Search GUI"
+echo "2) Classification GUI"
+read -p "Enter your choice (1 or 2): " choice
+
+# Run the selected Streamlit app
+echo "Launching Streamlit application..."
+if [ "$choice" = "1" ]; then
+    python -m streamlit run ./coventry-web-crawler/search_gui.py
+elif [ "$choice" = "2" ]; then
+    python -m streamlit run ./classification/classification_gui.py
+else
+    echo "Invalid choice. Please run the script again and select 1 or 2."
+    exit 1
+fi
